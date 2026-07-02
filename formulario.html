@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="formulario.css">
+    <title>Formulário</title>
+</head>
+<body>
+    <div class="title"> Formulário </div>
+    <fieldset>
+        <legend>Dados Pessoais</legend>
+        <label> Nome: <input type="text" name="Nome"/></label><br /><br />
+        <label> Cidade: <input type="text" name="idade"/></label><br /><br />
+        <label> Endereço: <input type="text" name="idade"/></label><br /><br />
+        <label> Estado:
+            <select name="estado">
+                <option value="">São Paulo</option>
+                <option value="">Rio de Janeiro</option>
+                <option value="">Minas Gerais</option>
+            </select>
+        </label>
+    </fieldset>
+
+    <fieldset>
+        <legend> Dados Profissionais</legend>
+        <label> Natureza do Cargo :
+            <input type="radio" name="cargo" value="1" checked> Gerência
+            <input type="radio" name="cargo" value="2" checked> Financeiro
+            <input type="radio" name="cargo" value="3" checked> Recepção
+            <input type="radio" name="cargo" value="4" checked> Administrativo
+            <input type="radio" name="cargo" value="5" checked> Juridico 
+        </label><br /><br /><br />
+
+        <label> Área de Interesse: 
+            <input type="checkbox"> Computação
+            <input type="checkbox"> Biologia
+            <input type="checkbox"> Meio Ambiente
+            <input type="checkbox"> Engenharia
+            <input type="checkbox"> História
+        
+        </label><br /><br /><br />
+        <label> Mini-Currículo:
+            <textarea name="mensagem" id="mensagem" rows="5" cols="33" placeholder="Digite seu texto aqui..."></textarea>
+        </label>
+
+    </fieldset>
+</body>
+</html>

@@ -1,0 +1,9 @@
+.title {
+    font-size: 80px;
+    color: rgb(0, 0, 0);
+}
+fieldset {
+    width: 35%;
+    height: auto;
+    background-color: rgb(224, 212, 214);
+}
